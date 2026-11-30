@@ -1,14 +1,14 @@
 # Available versions
 
-Generated 2026-11-23 from Mojang, Fabric, Forge and NeoForge by `tools/gen_template.py`; updated weekly by GitHub Actions.
+Generated 2026-11-30 from Mojang, Fabric, Forge and NeoForge by `tools/gen_template.py`; updated weekly by GitHub Actions.
 
 The loader version shown is what you get when `LOADER_VERSION` is empty. `-` means that loader has no build for that Minecraft version. Exact versions: `mcctl loader <loader> <mc-version>`.
 
 | Minecraft | Fabric | Forge | NeoForge |
 |---|---|---|---|
-| 26.3 | 0.20.1 | 66.1.9 (recommended) | 26.3.0.115 |
+| 26.3 | 0.20.1 | 66.1.9 (recommended) | 26.3.0.118 |
 | 26.2 | 0.20.1 | 65.1.5 (recommended) | 26.2.0.95 |
-| 26.1.2 | 0.20.1 | 64.1.5 (recommended) | 26.1.2.129 |
+| 26.1.2 | 0.20.1 | 64.1.5 (recommended) | 26.1.2.130 |
 | 26.1.1 | 0.20.1 | 63.0.2 (latest) | 26.1.1.15-beta (beta) |
 | 26.1 | 0.20.1 | 62.0.9 (latest) | 26.1.0.19-beta (beta) |
 | 1.21.11 | 0.20.1 | 61.2.4 (recommended) | 21.11.48 |
@@ -21,7 +21,7 @@ The loader version shown is what you get when `LOADER_VERSION` is empty. `-` mea
 | 1.21.4 | 0.20.1 | 54.1.22 (recommended) | 21.4.161 |
 | 1.21.3 | 0.20.1 | 53.1.16 (recommended) | 21.3.100 |
 | 1.21.2 | 0.20.1 | - | 21.2.1-beta (beta) |
-| 1.21.1 | 0.20.1 | 52.1.20 (recommended) | 21.1.267 |
+| 1.21.1 | 0.20.1 | 52.1.20 (recommended) | 21.1.268 |
 | 1.21 | 0.20.1 | 51.0.33 (latest) | 21.0.167 |
 | 1.20.6 | 0.20.1 | 50.2.14 (recommended) | 20.6.144 |
 | 1.20.5 | 0.20.1 | - | 20.5.21-beta (beta) |
